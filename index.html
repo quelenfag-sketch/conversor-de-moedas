@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>DevClub - Conversor de Moedas Avançado</title>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Logo / GIF do Topo -->
+        <header>
+            <img class="logo" src="./assets/logo. conversordemoedas.gif" alt="Logo Conversor de Moedas">
+        </header>
+
+        <!-- Caixa Principal -->
+        <main>
+            <div class="input-group">
+                <label>Converter <b>de</b></label>
+                <select class="currency-select-converter">
+                    <option value="real">R$ Real Brasileiro</option>
+                    <option value="dolar">US$ Dólar Americano</option>
+                    <option value="euro">€ Euro</option>
+                    <option value="libra">£ Libra Esterlina</option>
+                    <option value="dolar-australiano">A$ Dólar Australiano</option>
+                    <option value="iene">¥ Iene Japonês</option>
+                    <option value="won-sul">₩ Won Sul-Coreano</option>
+                    <option value="won-norte">₩ Won Norte-Coreano</option>
+                    <option value="rupia">Rp Rupia Indonésia</option>
+                    <option value="peso-argentino">ARS Peso Argentino</option>
+                    <option value="peso-mexicano">MXN Peso Mexicano</option>
+                    <option value="peso-paraguaio">PYG Guarani Paraguaio</option>
+                    <option value="peso-uruguaio">UYU Peso Uruguaio</option>
+                    <option value="peso-venezuelano">VES Bolívar Venezuelano</option>
+                    <option value="bitcoin">₿ Bitcoin</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>Converter <b>para</b></label>
+                <select class="currency-select">
+                    <option value="dolar" selected>US$ Dólar Americano</option>
+                    <option value="real">R$ Real Brasileiro</option>
+                    <option value="euro">€ Euro</option>
+                    <option value="libra">£ Libra Esterlina</option>
+                    <option value="dolar-australiano">A$ Dólar Australiano</option>
+                    <option value="iene">¥ Iene Japonês</option>
+                    <option value="won-sul">₩ Won Sul-Coreano</option>
+                    <option value="won-norte">₩ Won Norte-Coreano</option>
+                    <option value="rupia">Rp Rupia Indonésia</option>
+                    <option value="peso-argentino">ARS Peso Argentino</option>
+                    <option value="peso-mexicano">MXN Peso Mexicano</option>
+                    <option value="peso-paraguaio">PYG Guarani Paraguaio</option>
+                    <option value="peso-uruguaio">UYU Peso Uruguaio</option>
+                    <option value="peso-venezuelano">VES Bolívar Venezuelano</option>
+                    <option value="bitcoin">₿ Bitcoin</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>Valor a converter</label>
+                <input class="input-value" type="text" placeholder="Ex: 1000">
+            </div>
+
+            <button class="convert-button">Converter Agora</button>
+
+            <!-- Seção de Resultados -->
+            <section class="result-section">
+                <div class="currency-box">
+                    <img class="currency-img-converter" src="./assets/brasil.png" alt="Bandeira Moeda Base">
+                    <span class="currency-name currency-label-name-converter">Real Brasileiro</span>
+                    <p class="currency-value currency-value-to-convert">R$ 0,00</p>
+                </div>
+
+                <img class="arrow-img" src="./assets/seta.png" alt="Seta Indicativa">
+
+                <div class="currency-box">
+                    <img class="currency-img" src="./assets/USA.png" alt="Bandeira Moeda Convertida">
+                    <span class="currency-name currency-label-name">Dólar Americano</span>
+                    <p class="currency-value currency-value-converted">US$ 0,00</p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
